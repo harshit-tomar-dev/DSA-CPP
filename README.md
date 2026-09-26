@@ -1,11 +1,12 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 11 (Easy: 5, Medium: 6, Hard: 0)
+Solved: 12 (Easy: 6, Medium: 6, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-09-26 |
+| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-09-26 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-09-26 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-09-26 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-09-26 |
@@ -15,5 +16,5 @@ Solved: 11 (Easy: 5, Medium: 6, Hard: 0)
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-09-26 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
-| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-09-26 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
