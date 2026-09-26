@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 18 (Easy: 8, Medium: 10, Hard: 0)
+Solved: 19 (Easy: 9, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -20,7 +20,8 @@ Solved: 18 (Easy: 8, Medium: 10, Hard: 0)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-09-26 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-26 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-26 |
+| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
