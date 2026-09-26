@@ -1,10 +1,11 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 17 (Easy: 7, Medium: 10, Hard: 0)
+Solved: 18 (Easy: 8, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-09-26 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-09-26 |
 | 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-09-26 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-09-26 |
@@ -21,5 +22,5 @@ Solved: 17 (Easy: 7, Medium: 10, Hard: 0)
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-09-26 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
