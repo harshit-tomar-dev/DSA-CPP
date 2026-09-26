@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 13 (Easy: 6, Medium: 7, Hard: 0)
+Solved: 14 (Easy: 6, Medium: 8, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -14,8 +14,9 @@ Solved: 13 (Easy: 6, Medium: 7, Hard: 0)
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-09-26 |
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-09-26 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-09-26 |
+| 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-26 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
-| 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-26 |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
