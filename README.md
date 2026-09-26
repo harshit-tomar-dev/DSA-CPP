@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 12 (Easy: 6, Medium: 6, Hard: 0)
+Solved: 13 (Easy: 6, Medium: 7, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,4 +17,5 @@ Solved: 12 (Easy: 6, Medium: 6, Hard: 0)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
+| 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
