@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 15 (Easy: 6, Medium: 9, Hard: 0)
+Solved: 16 (Easy: 6, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,7 +17,8 @@ Solved: 15 (Easy: 6, Medium: 9, Hard: 0)
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-09-26 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-26 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-26 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-26 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-09-26 |
 <!-- LEETHUB:TABLE:END -->
