@@ -1,27 +1,28 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 19 (Easy: 9, Medium: 10, Hard: 0)
+Solved: 20 (Easy: 9, Medium: 10, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-09-26 |
-| 704 | [Binary Search](704-binary-search/) | Easy | 2026-09-26 |
-| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-09-26 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-09-26 |
-| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-09-26 |
-| 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-09-26 |
-| 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-09-26 |
-| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-09-26 |
-| 169 | [Majority Element](169-majority-element/) | Easy | 2026-09-26 |
-| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-09-26 |
-| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-09-26 |
-| 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-26 |
-| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-26 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-09-26 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-26 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-26 |
-| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-26 |
-| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-26 |
-| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-09-26 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-09-28 |
+| 704 | [Binary Search](704-binary-search/) | Easy | 2026-09-28 |
+| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-09-28 |
+| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-09-28 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-09-28 |
+| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-09-28 |
+| 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-09-28 |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-09-28 |
+| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-09-28 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-09-28 |
+| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-09-28 |
+| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-09-28 |
+| 155 | [Min Stack](155-min-stack/) | Medium | 2026-09-28 |
+| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-09-28 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-09-28 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-09-28 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-28 |
+| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-28 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-28 |
+| 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-09-28 |
 <!-- LEETHUB:TABLE:END -->
