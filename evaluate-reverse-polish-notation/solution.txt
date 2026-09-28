@@ -1,0 +1,14 @@
+                }
+                else {
+                    st.push(a / b);
+                }
+            }
+            else {
+                st.push(stoi(token));
+            }
+        }
+
+        return st.top();
+    }
+};
+
