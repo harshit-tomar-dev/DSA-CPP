@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 20 (Easy: 9, Medium: 10, Hard: 1)
+Solved: 21 (Easy: 9, Medium: 10, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Solved: 20 (Easy: 9, Medium: 10, Hard: 1)
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-09-28 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-09-28 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-09-28 |
+| 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-09-28 |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-09-28 |
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-09-28 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-09-28 |
@@ -24,5 +25,5 @@ Solved: 20 (Easy: 9, Medium: 10, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-09-28 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-09-28 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-09-28 |
-| 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-09-28 |
+|  | [evaluate-reverse-polish-notation](evaluate-reverse-polish-notation/) | Unknown | 2026-09-28 |
 <!-- LEETHUB:TABLE:END -->
