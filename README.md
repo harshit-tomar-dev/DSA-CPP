@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 24 (Easy: 10, Medium: 12, Hard: 2)
+Solved: 25 (Easy: 10, Medium: 13, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -22,11 +22,12 @@ Solved: 24 (Easy: 10, Medium: 12, Hard: 2)
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-02 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-02 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-02 |
+| 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-02 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-10-02 |
 | 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-10-02 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-10-02 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-02 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-02 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-02 |
-| 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-02 |
+| 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-02 |
 <!-- LEETHUB:TABLE:END -->
