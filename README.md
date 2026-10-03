@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 26 (Easy: 11, Medium: 13, Hard: 2)
+Solved: 27 (Easy: 12, Medium: 13, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -21,6 +21,7 @@ Solved: 26 (Easy: 11, Medium: 13, Hard: 2)
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-10-03 |
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-10-03 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-03 |
+| 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-10-03 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-03 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-03 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-03 |
@@ -30,5 +31,5 @@ Solved: 26 (Easy: 11, Medium: 13, Hard: 2)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-03 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-03 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-03 |
-| 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-10-03 |
+| 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-03 |
 <!-- LEETHUB:TABLE:END -->
