@@ -1,10 +1,11 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 29 (Easy: 12, Medium: 15, Hard: 2)
+Solved: 30 (Easy: 13, Medium: 15, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-05 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-05 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-05 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-05 |
@@ -33,5 +34,5 @@ Solved: 29 (Easy: 12, Medium: 15, Hard: 2)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-05 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-05 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-05 |
-| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-05 |
+| 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-05 |
 <!-- LEETHUB:TABLE:END -->
