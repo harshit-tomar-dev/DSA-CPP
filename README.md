@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 31 (Easy: 14, Medium: 15, Hard: 2)
+Solved: 32 (Easy: 15, Medium: 15, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Solved: 31 (Easy: 14, Medium: 15, Hard: 2)
 | 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-06 |
 | 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-10-06 |
 | 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation/) | Medium | 2026-10-06 |
+| 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-10-06 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-10-06 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-10-06 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-06 |
@@ -35,5 +36,5 @@ Solved: 31 (Easy: 14, Medium: 15, Hard: 2)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-06 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-06 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-06 |
-| 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-10-06 |
+| 231 | [Power of Two](231-power-of-two/) | Easy | 2026-10-06 |
 <!-- LEETHUB:TABLE:END -->
