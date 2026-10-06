@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 32 (Easy: 15, Medium: 15, Hard: 2)
+Solved: 33 (Easy: 15, Medium: 16, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Solved: 32 (Easy: 15, Medium: 15, Hard: 2)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-06 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-06 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-06 |
+| 231 | [Power of Two](231-power-of-two/) | Easy | 2026-10-06 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-10-06 |
 | 143 | [Reorder List](143-reorder-list/) | Medium | 2026-10-06 |
 | 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-10-06 |
@@ -36,5 +37,5 @@ Solved: 32 (Easy: 15, Medium: 15, Hard: 2)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-06 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-06 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-06 |
-| 231 | [Power of Two](231-power-of-two/) | Easy | 2026-10-06 |
+| 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-10-06 |
 <!-- LEETHUB:TABLE:END -->
