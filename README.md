@@ -1,13 +1,14 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 35 (Easy: 15, Medium: 18, Hard: 2)
+Solved: 36 (Easy: 15, Medium: 18, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-09 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-09 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-09 |
+| 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-09 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-09 |
 | 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-10-09 |
 | 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-09 |
@@ -39,5 +40,5 @@ Solved: 35 (Easy: 15, Medium: 18, Hard: 2)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-09 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-09 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-09 |
-| 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-09 |
+| 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-09 |
 <!-- LEETHUB:TABLE:END -->
