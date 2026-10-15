@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 41 (Easy: 19, Medium: 19, Hard: 3)
+Solved: 42 (Easy: 19, Medium: 20, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Solved: 41 (Easy: 19, Medium: 19, Hard: 3)
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-15 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-15 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-15 |
+| 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-15 |
 | 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-10-15 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-15 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-15 |
@@ -45,5 +46,5 @@ Solved: 41 (Easy: 19, Medium: 19, Hard: 3)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-15 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-15 |
-| 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-15 |
+| 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-10-15 |
 <!-- LEETHUB:TABLE:END -->
