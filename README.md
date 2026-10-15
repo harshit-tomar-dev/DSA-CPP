@@ -1,11 +1,12 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 40 (Easy: 18, Medium: 19, Hard: 3)
+Solved: 41 (Easy: 19, Medium: 19, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-15 |
+| 110 | [Balanced Binary Tree](110-balanced-binary-tree/) | Easy | 2026-10-15 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-15 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-15 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-15 |
@@ -44,5 +45,5 @@ Solved: 40 (Easy: 18, Medium: 19, Hard: 3)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-15 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-15 |
-| 110 | [Balanced Binary Tree](110-balanced-binary-tree/) | Easy | 2026-10-15 |
+| 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-15 |
 <!-- LEETHUB:TABLE:END -->
