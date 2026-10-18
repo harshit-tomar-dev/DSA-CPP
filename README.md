@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 44 (Easy: 20, Medium: 21, Hard: 3)
+Solved: 45 (Easy: 20, Medium: 22, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -49,4 +49,5 @@ Solved: 44 (Easy: 20, Medium: 21, Hard: 3)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-18 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-18 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-18 |
+| 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-18 |
 <!-- LEETHUB:TABLE:END -->
