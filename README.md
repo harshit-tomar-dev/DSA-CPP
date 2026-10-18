@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 43 (Easy: 20, Medium: 20, Hard: 3)
+Solved: 44 (Easy: 20, Medium: 21, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -41,11 +41,12 @@ Solved: 43 (Easy: 20, Medium: 20, Hard: 3)
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-10-18 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-10-18 |
 | 143 | [Reorder List](143-reorder-list/) | Medium | 2026-10-18 |
+| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-10-18 |
 | 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-10-18 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-10-18 |
 | 572 | [Subtree of Another Tree](572-subtree-of-another-tree/) | Easy | 2026-10-18 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-18 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-18 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-18 |
-| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-10-18 |
+| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-18 |
 <!-- LEETHUB:TABLE:END -->
