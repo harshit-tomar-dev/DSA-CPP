@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 47 (Easy: 20, Medium: 24, Hard: 3)
+Solved: 48 (Easy: 20, Medium: 25, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -22,6 +22,7 @@ Solved: 47 (Easy: 20, Medium: 24, Hard: 3)
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-10-19 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-10-19 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-19 |
+| 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-19 |
 | 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-19 |
 | 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-10-19 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-19 |
@@ -51,5 +52,5 @@ Solved: 47 (Easy: 20, Medium: 24, Hard: 3)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-19 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-19 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-19 |
-| 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-19 |
+| 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-10-19 |
 <!-- LEETHUB:TABLE:END -->
