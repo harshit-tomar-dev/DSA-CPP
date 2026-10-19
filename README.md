@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 46 (Easy: 20, Medium: 23, Hard: 3)
+Solved: 47 (Easy: 20, Medium: 24, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Solved: 46 (Easy: 20, Medium: 23, Hard: 3)
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-19 |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-10-19 |
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-10-19 |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-10-19 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-10-19 |
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-10-19 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-19 |
@@ -50,5 +51,5 @@ Solved: 46 (Easy: 20, Medium: 23, Hard: 3)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-19 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-19 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-19 |
-| 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-10-19 |
+| 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-19 |
 <!-- LEETHUB:TABLE:END -->
