@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 50 (Easy: 21, Medium: 26, Hard: 3)
+Solved: 51 (Easy: 21, Medium: 27, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -25,6 +25,7 @@ Solved: 50 (Easy: 21, Medium: 26, Hard: 3)
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-20 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-20 |
 | 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-10-20 |
+| 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-10-20 |
 | 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-20 |
 | 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-10-20 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-20 |
@@ -54,5 +55,5 @@ Solved: 50 (Easy: 21, Medium: 26, Hard: 3)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-20 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-20 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-20 |
-| 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-10-20 |
+| 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-10-20 |
 <!-- LEETHUB:TABLE:END -->
