@@ -1,56 +1,57 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 48 (Easy: 20, Medium: 25, Hard: 3)
+Solved: 49 (Easy: 21, Medium: 25, Hard: 3)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-19 |
-| 110 | [Balanced Binary Tree](110-balanced-binary-tree/) | Easy | 2026-10-19 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-19 |
-| 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-19 |
-| 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-19 |
-| 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-19 |
-| 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-10-19 |
-| 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-19 |
-| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-19 |
-| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-10-19 |
-| 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-19 |
-| 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-10-19 |
-| 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation/) | Medium | 2026-10-19 |
-| 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-10-19 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-10-19 |
-| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-10-19 |
-| 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-19 |
-| 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-19 |
-| 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-19 |
-| 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-10-19 |
-| 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-19 |
-| 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-10-19 |
-| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-10-19 |
-| 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-10-19 |
-| 169 | [Majority Element](169-majority-element/) | Easy | 2026-10-19 |
-| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-10-19 |
-| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-19 |
-| 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-10-19 |
-| 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-19 |
-| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-19 |
-| 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-19 |
-| 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-19 |
-| 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-19 |
-| 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-10-19 |
-| 46 | [Permutations](46-permutations/) | Medium | 2026-10-19 |
-| 231 | [Power of Two](231-power-of-two/) | Easy | 2026-10-19 |
-| 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-10-19 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-10-19 |
-| 143 | [Reorder List](143-reorder-list/) | Medium | 2026-10-19 |
-| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-10-19 |
-| 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-10-19 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-10-19 |
-| 572 | [Subtree of Another Tree](572-subtree-of-another-tree/) | Easy | 2026-10-19 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-19 |
-| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-19 |
-| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-19 |
-| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-19 |
-| 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-10-19 |
+| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-10-20 |
+| 110 | [Balanced Binary Tree](110-balanced-binary-tree/) | Easy | 2026-10-20 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-10-20 |
+| 704 | [Binary Search](704-binary-search/) | Easy | 2026-10-20 |
+| 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-20 |
+| 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-20 |
+| 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-10-20 |
+| 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-20 |
+| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-20 |
+| 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-10-20 |
+| 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-10-20 |
+| 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-20 |
+| 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-10-20 |
+| 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation/) | Medium | 2026-10-20 |
+| 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-10-20 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-10-20 |
+| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-10-20 |
+| 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-20 |
+| 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-20 |
+| 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-20 |
+| 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-10-20 |
+| 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-20 |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-10-20 |
+| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-10-20 |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-10-20 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-10-20 |
+| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-10-20 |
+| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-20 |
+| 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-10-20 |
+| 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-20 |
+| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-20 |
+| 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-20 |
+| 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-20 |
+| 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-20 |
+| 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-10-20 |
+| 46 | [Permutations](46-permutations/) | Medium | 2026-10-20 |
+| 231 | [Power of Two](231-power-of-two/) | Easy | 2026-10-20 |
+| 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-10-20 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-10-20 |
+| 143 | [Reorder List](143-reorder-list/) | Medium | 2026-10-20 |
+| 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-10-20 |
+| 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-10-20 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-10-20 |
+| 572 | [Subtree of Another Tree](572-subtree-of-another-tree/) | Easy | 2026-10-20 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-10-20 |
+| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-20 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-20 |
+| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-20 |
+| 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-10-20 |
 <!-- LEETHUB:TABLE:END -->
