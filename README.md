@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 53 (Easy: 22, Medium: 28, Hard: 3)
+Solved: 54 (Easy: 22, Medium: 28, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Solved: 53 (Easy: 22, Medium: 28, Hard: 3)
 | 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-10-25 |
 | 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-10-25 |
 | 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-25 |
+| 378 | [Kth Smallest Element in a Sorted Matrix](378-kth-smallest-element-in-a-sorted-matrix/) | Medium | 2026-10-25 |
 | 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-10-25 |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/) | Easy | 2026-10-25 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-10-25 |
@@ -57,5 +58,5 @@ Solved: 53 (Easy: 22, Medium: 28, Hard: 3)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-25 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-25 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-25 |
-| 378 | [Kth Smallest Element in a Sorted Matrix](378-kth-smallest-element-in-a-sorted-matrix/) | Medium | 2026-10-25 |
+| 295 | [Find Median from Data Stream](295-find-median-from-data-stream/) | Hard | 2026-10-25 |
 <!-- LEETHUB:TABLE:END -->
