@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 55 (Easy: 22, Medium: 29, Hard: 4)
+Solved: 56 (Easy: 23, Medium: 29, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -42,6 +42,7 @@ Solved: 55 (Easy: 22, Medium: 29, Hard: 4)
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-26 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-26 |
 | 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-26 |
+| 200 | [Number of Islands](200-number-of-islands/) | Medium | 2026-10-26 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-26 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-26 |
 | 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-10-26 |
@@ -59,5 +60,5 @@ Solved: 55 (Easy: 22, Medium: 29, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-26 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-26 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-26 |
-| 200 | [Number of Islands](200-number-of-islands/) | Medium | 2026-10-26 |
+| 733 | [Flood Fill](733-flood-fill/) | Easy | 2026-10-26 |
 <!-- LEETHUB:TABLE:END -->
