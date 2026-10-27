@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 57 (Easy: 23, Medium: 30, Hard: 4)
+Solved: 58 (Easy: 23, Medium: 31, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Solved: 57 (Easy: 23, Medium: 30, Hard: 4)
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-27 |
 | 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-27 |
 | 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-10-27 |
+| 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-10-27 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-27 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-27 |
 | 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-10-27 |
@@ -61,5 +62,5 @@ Solved: 57 (Easy: 23, Medium: 30, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-27 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-27 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-27 |
-| 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-10-27 |
+| 695 | [Max Area of Island](695-max-area-of-island/) | Medium | 2026-10-27 |
 <!-- LEETHUB:TABLE:END -->
