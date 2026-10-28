@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 60 (Easy: 23, Medium: 33, Hard: 4)
+Solved: 61 (Easy: 23, Medium: 34, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Solved: 60 (Easy: 23, Medium: 33, Hard: 4)
 | 733 | [Flood Fill](733-flood-fill/) | Easy | 2026-10-28 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-10-28 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-10-28 |
+| 785 | [Is Graph Bipartite?](785-is-graph-bipartite/) | Medium | 2026-10-28 |
 | 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-10-28 |
 | 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-10-28 |
 | 230 | [Kth Smallest Element in a BST](230-kth-smallest-element-in-a-bst/) | Medium | 2026-10-28 |
@@ -64,5 +65,5 @@ Solved: 60 (Easy: 23, Medium: 33, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-28 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-28 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-28 |
-| 785 | [Is Graph Bipartite?](785-is-graph-bipartite/) | Medium | 2026-10-28 |
+| 207 | [Course Schedule](207-course-schedule/) | Medium | 2026-10-28 |
 <!-- LEETHUB:TABLE:END -->
