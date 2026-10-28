@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 59 (Easy: 23, Medium: 32, Hard: 4)
+Solved: 60 (Easy: 23, Medium: 33, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -46,6 +46,7 @@ Solved: 59 (Easy: 23, Medium: 32, Hard: 4)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-28 |
 | 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-28 |
 | 200 | [Number of Islands](200-number-of-islands/) | Medium | 2026-10-28 |
+| 547 | [Number of Provinces](547-number-of-provinces/) | Medium | 2026-10-28 |
 | 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-10-28 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-10-28 |
 | 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-10-28 |
@@ -63,5 +64,5 @@ Solved: 59 (Easy: 23, Medium: 32, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-28 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-28 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-28 |
-| 547 | [Number of Provinces](547-number-of-provinces/) | Medium | 2026-10-28 |
+| 785 | [Is Graph Bipartite?](785-is-graph-bipartite/) | Medium | 2026-10-28 |
 <!-- LEETHUB:TABLE:END -->
