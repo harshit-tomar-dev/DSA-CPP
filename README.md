@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 63 (Easy: 23, Medium: 36, Hard: 4)
+Solved: 64 (Easy: 23, Medium: 37, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Solved: 63 (Easy: 23, Medium: 36, Hard: 4)
 | 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-10-29 |
 | 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation/) | Medium | 2026-10-29 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-10-29 |
+| 802 | [Find Eventual Safe States](802-find-eventual-safe-states/) | Medium | 2026-10-29 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-10-29 |
 | 295 | [Find Median from Data Stream](295-find-median-from-data-stream/) | Hard | 2026-10-29 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-10-29 |
@@ -67,5 +68,5 @@ Solved: 63 (Easy: 23, Medium: 36, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-29 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-29 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-29 |
-| 802 | [Find Eventual Safe States](802-find-eventual-safe-states/) | Medium | 2026-10-29 |
+| 743 | [Network Delay Time](743-network-delay-time/) | Medium | 2026-10-29 |
 <!-- LEETHUB:TABLE:END -->
