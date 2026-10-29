@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 62 (Easy: 23, Medium: 35, Hard: 4)
+Solved: 63 (Easy: 23, Medium: 36, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Solved: 62 (Easy: 23, Medium: 35, Hard: 4)
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-29 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-29 |
 | 207 | [Course Schedule](207-course-schedule/) | Medium | 2026-10-29 |
+| 210 | [Course Schedule II](210-course-schedule-ii/) | Medium | 2026-10-29 |
 | 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-10-29 |
 | 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-10-29 |
 | 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-10-29 |
@@ -66,5 +67,5 @@ Solved: 62 (Easy: 23, Medium: 35, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-29 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-29 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-29 |
-| 210 | [Course Schedule II](210-course-schedule-ii/) | Medium | 2026-10-29 |
+| 802 | [Find Eventual Safe States](802-find-eventual-safe-states/) | Medium | 2026-10-29 |
 <!-- LEETHUB:TABLE:END -->
