@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 66 (Easy: 23, Medium: 39, Hard: 4)
+Solved: 67 (Easy: 23, Medium: 40, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -47,6 +47,7 @@ Solved: 66 (Easy: 23, Medium: 39, Hard: 4)
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-10-31 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-10-31 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-10-31 |
+| 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-10-31 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-10-31 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-10-31 |
 | 51 | [N-Queens](51-n-queens/) | Hard | 2026-10-31 |
@@ -70,5 +71,5 @@ Solved: 66 (Easy: 23, Medium: 39, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-31 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-31 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-31 |
-| 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-10-31 |
+| 684 | [Redundant Connection](684-redundant-connection/) | Medium | 2026-10-31 |
 <!-- LEETHUB:TABLE:END -->
