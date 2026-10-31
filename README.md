@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 65 (Easy: 23, Medium: 38, Hard: 4)
+Solved: 66 (Easy: 23, Medium: 39, Hard: 4)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Solved: 65 (Easy: 23, Medium: 38, Hard: 4)
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-10-31 |
 | 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-10-31 |
 | 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-10-31 |
+| 787 | [Cheapest Flights Within K Stops](787-cheapest-flights-within-k-stops/) | Medium | 2026-10-31 |
 | 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-10-31 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-10-31 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-10-31 |
@@ -69,5 +70,5 @@ Solved: 65 (Easy: 23, Medium: 38, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-10-31 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-10-31 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-10-31 |
-| 787 | [Cheapest Flights Within K Stops](787-cheapest-flights-within-k-stops/) | Medium | 2026-10-31 |
+| 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-10-31 |
 <!-- LEETHUB:TABLE:END -->
