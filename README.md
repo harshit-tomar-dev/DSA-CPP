@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 69 (Easy: 23, Medium: 41, Hard: 5)
+Solved: 70 (Easy: 23, Medium: 41, Hard: 6)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -74,4 +74,5 @@ Solved: 69 (Easy: 23, Medium: 41, Hard: 5)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-01 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-01 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-01 |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-01 |
 <!-- LEETHUB:TABLE:END -->
