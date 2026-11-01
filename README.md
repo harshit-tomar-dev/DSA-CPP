@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 70 (Easy: 23, Medium: 41, Hard: 6)
+Solved: 71 (Easy: 23, Medium: 42, Hard: 6)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Solved: 70 (Easy: 23, Medium: 41, Hard: 6)
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-11-01 |
 | 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-11-01 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-11-01 |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-01 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-11-01 |
 | 51 | [N-Queens](51-n-queens/) | Hard | 2026-11-01 |
 | 743 | [Network Delay Time](743-network-delay-time/) | Medium | 2026-11-01 |
@@ -74,5 +75,5 @@ Solved: 70 (Easy: 23, Medium: 41, Hard: 6)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-01 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-01 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-01 |
-| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-01 |
+| 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-11-01 |
 <!-- LEETHUB:TABLE:END -->
