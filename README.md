@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 68 (Easy: 23, Medium: 41, Hard: 4)
+Solved: 69 (Easy: 23, Medium: 41, Hard: 5)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -63,6 +63,7 @@ Solved: 68 (Easy: 23, Medium: 41, Hard: 4)
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-11-01 |
 | 684 | [Redundant Connection](684-redundant-connection/) | Medium | 2026-11-01 |
 | 143 | [Reorder List](143-reorder-list/) | Medium | 2026-11-01 |
+| 990 | [Satisfiability of Equality Equations](990-satisfiability-of-equality-equations/) | Medium | 2026-11-01 |
 | 700 | [Search in a Binary Search Tree](700-search-in-a-binary-search-tree/) | Easy | 2026-11-01 |
 | 239 | [Sliding Window Maximum](239-sliding-window-maximum/) | Hard | 2026-11-01 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-11-01 |
@@ -72,5 +73,5 @@ Solved: 68 (Easy: 23, Medium: 41, Hard: 4)
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-11-01 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-01 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-01 |
-| 990 | [Satisfiability of Equality Equations](990-satisfiability-of-equality-equations/) | Medium | 2026-11-01 |
+| 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-01 |
 <!-- LEETHUB:TABLE:END -->
