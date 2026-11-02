@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 73 (Easy: 23, Medium: 44, Hard: 6)
+Solved: 74 (Easy: 23, Medium: 44, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -60,6 +60,7 @@ Solved: 73 (Easy: 23, Medium: 44, Hard: 6)
 | 933 | [Number of Recent Calls](933-number-of-recent-calls/) | Easy | 2026-11-02 |
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-11-02 |
 | 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-11-02 |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | 2026-11-02 |
 | 46 | [Permutations](46-permutations/) | Medium | 2026-11-02 |
 | 231 | [Power of Two](231-power-of-two/) | Easy | 2026-11-02 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-11-02 |
@@ -77,5 +78,5 @@ Solved: 73 (Easy: 23, Medium: 44, Hard: 6)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-02 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-02 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-02 |
-| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | 2026-11-02 |
+| 778 | [Swim in Rising Water](778-swim-in-rising-water/) | Hard | 2026-11-02 |
 <!-- LEETHUB:TABLE:END -->
