@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 72 (Easy: 23, Medium: 43, Hard: 6)
+Solved: 73 (Easy: 23, Medium: 44, Hard: 6)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -22,6 +22,7 @@ Solved: 72 (Easy: 23, Medium: 43, Hard: 6)
 | 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-11-02 |
 | 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-11-02 |
 | 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-11-02 |
+| 399 | [Evaluate Division](399-evaluate-division/) | Medium | 2026-11-02 |
 | 150 | [Evaluate Reverse Polish Notation](150-evaluate-reverse-polish-notation/) | Medium | 2026-11-02 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | 2026-11-02 |
 | 802 | [Find Eventual Safe States](802-find-eventual-safe-states/) | Medium | 2026-11-02 |
@@ -76,5 +77,5 @@ Solved: 72 (Easy: 23, Medium: 43, Hard: 6)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-02 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-02 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-02 |
-| 399 | [Evaluate Division](399-evaluate-division/) | Medium | 2026-11-02 |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | 2026-11-02 |
 <!-- LEETHUB:TABLE:END -->
