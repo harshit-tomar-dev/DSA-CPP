@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 77 (Easy: 25, Medium: 45, Hard: 7)
+Solved: 78 (Easy: 26, Medium: 45, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -32,6 +32,7 @@ Solved: 77 (Easy: 25, Medium: 45, Hard: 7)
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-11-03 |
 | 733 | [Flood Fill](733-flood-fill/) | Easy | 2026-11-03 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-11-03 |
+| 198 | [House Robber](198-house-robber/) | Medium | 2026-11-03 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-11-03 |
 | 785 | [Is Graph Bipartite?](785-is-graph-bipartite/) | Medium | 2026-11-03 |
 | 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-11-03 |
@@ -81,5 +82,5 @@ Solved: 77 (Easy: 25, Medium: 45, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-03 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-03 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-03 |
-| 198 | [House Robber](198-house-robber/) | Medium | 2026-11-03 |
+| 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/) | Easy | 2026-11-03 |
 <!-- LEETHUB:TABLE:END -->
