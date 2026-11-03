@@ -1,4 +1,4 @@
-// 0 ms | 17.5 MB
+// 1 ms | 17.3 MB
 class Solution {
 public:
     int minCostClimbingStairs(vector<int>& cost) {
