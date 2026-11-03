@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 76 (Easy: 25, Medium: 44, Hard: 7)
+Solved: 77 (Easy: 25, Medium: 45, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Solved: 76 (Easy: 25, Medium: 44, Hard: 7)
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-11-03 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-11-03 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-11-03 |
+| 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs/) | Easy | 2026-11-03 |
 | 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-11-03 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-11-03 |
 | 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-03 |
@@ -80,5 +81,5 @@ Solved: 76 (Easy: 25, Medium: 44, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-03 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-03 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-03 |
-| 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs/) | Easy | 2026-11-03 |
+| 198 | [House Robber](198-house-robber/) | Medium | 2026-11-03 |
 <!-- LEETHUB:TABLE:END -->
