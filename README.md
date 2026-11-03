@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 75 (Easy: 24, Medium: 44, Hard: 7)
+Solved: 76 (Easy: 25, Medium: 44, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Solved: 75 (Easy: 24, Medium: 44, Hard: 7)
 | 257 | [Binary Tree Paths](257-binary-tree-paths/) | Easy | 2026-11-03 |
 | 144 | [Binary Tree Preorder Traversal](144-binary-tree-preorder-traversal/) | Easy | 2026-11-03 |
 | 787 | [Cheapest Flights Within K Stops](787-cheapest-flights-within-k-stops/) | Medium | 2026-11-03 |
+| 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2026-11-03 |
 | 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-11-03 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-11-03 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-11-03 |
@@ -79,5 +80,5 @@ Solved: 75 (Easy: 24, Medium: 44, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-03 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-03 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-03 |
-| 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2026-11-03 |
+| 746 | [Min Cost Climbing Stairs](746-min-cost-climbing-stairs/) | Easy | 2026-11-03 |
 <!-- LEETHUB:TABLE:END -->
