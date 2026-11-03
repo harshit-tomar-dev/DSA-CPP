@@ -1,4 +1,4 @@
-// 0 ms | 9.9 MB
+// 0 ms | 9.8 MB
 class Solution {
 public:
     int rob(vector<int>& nums) {
