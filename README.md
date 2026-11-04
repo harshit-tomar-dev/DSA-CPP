@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 79 (Easy: 26, Medium: 46, Hard: 7)
+Solved: 80 (Easy: 26, Medium: 47, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -33,6 +33,7 @@ Solved: 79 (Easy: 26, Medium: 46, Hard: 7)
 | 733 | [Flood Fill](733-flood-fill/) | Easy | 2026-11-04 |
 | 904 | [Fruit Into Baskets](904-fruit-into-baskets/) | Medium | 2026-11-04 |
 | 198 | [House Robber](198-house-robber/) | Medium | 2026-11-04 |
+| 213 | [House Robber II](213-house-robber-ii/) | Medium | 2026-11-04 |
 | 701 | [Insert into a Binary Search Tree](701-insert-into-a-binary-search-tree/) | Medium | 2026-11-04 |
 | 785 | [Is Graph Bipartite?](785-is-graph-bipartite/) | Medium | 2026-11-04 |
 | 703 | [Kth Largest Element in a Stream](703-kth-largest-element-in-a-stream/) | Easy | 2026-11-04 |
@@ -83,5 +84,5 @@ Solved: 79 (Easy: 26, Medium: 46, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-04 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-04 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-04 |
-| 213 | [House Robber II](213-house-robber-ii/) | Medium | 2026-11-04 |
+| 740 | [Delete and Earn](740-delete-and-earn/) | Medium | 2026-11-04 |
 <!-- LEETHUB:TABLE:END -->
