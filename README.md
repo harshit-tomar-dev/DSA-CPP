@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 80 (Easy: 26, Medium: 47, Hard: 7)
+Solved: 81 (Easy: 26, Medium: 48, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Solved: 80 (Easy: 26, Medium: 47, Hard: 7)
 | 207 | [Course Schedule](207-course-schedule/) | Medium | 2026-11-04 |
 | 210 | [Course Schedule II](210-course-schedule-ii/) | Medium | 2026-11-04 |
 | 739 | [Daily Temperatures](739-daily-temperatures/) | Medium | 2026-11-04 |
+| 740 | [Delete and Earn](740-delete-and-earn/) | Medium | 2026-11-04 |
 | 450 | [Delete Node in a BST](450-delete-node-in-a-bst/) | Medium | 2026-11-04 |
 | 641 | [Design Circular Deque](641-design-circular-deque/) | Medium | 2026-11-04 |
 | 622 | [Design Circular Queue](622-design-circular-queue/) | Medium | 2026-11-04 |
@@ -84,5 +85,5 @@ Solved: 80 (Easy: 26, Medium: 47, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-04 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-04 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-04 |
-| 740 | [Delete and Earn](740-delete-and-earn/) | Medium | 2026-11-04 |
+| 62 | [Unique Paths](62-unique-paths/) | Medium | 2026-11-04 |
 <!-- LEETHUB:TABLE:END -->
