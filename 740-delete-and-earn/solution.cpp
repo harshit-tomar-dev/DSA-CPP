@@ -1,4 +1,4 @@
-// 0 ms | 15.5 MB
+// 1 ms | 15.3 MB
 class Solution {
 public:
     int deleteAndEarn(vector<int>& nums) {
