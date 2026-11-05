@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 82 (Easy: 26, Medium: 49, Hard: 7)
+Solved: 83 (Easy: 26, Medium: 50, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -82,9 +82,10 @@ Solved: 82 (Easy: 26, Medium: 49, Hard: 7)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-11-05 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-11-05 |
 | 62 | [Unique Paths](62-unique-paths/) | Medium | 2026-11-05 |
+| 63 | [Unique Paths II](63-unique-paths-ii/) | Medium | 2026-11-05 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-11-05 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-05 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-05 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-05 |
-| 63 | [Unique Paths II](63-unique-paths-ii/) | Medium | 2026-11-05 |
+| 64 | [Minimum Path Sum](64-minimum-path-sum/) | Medium | 2026-11-05 |
 <!-- LEETHUB:TABLE:END -->
