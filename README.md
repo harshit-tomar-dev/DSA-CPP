@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 83 (Easy: 26, Medium: 50, Hard: 7)
+Solved: 84 (Easy: 26, Medium: 51, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -58,6 +58,7 @@ Solved: 83 (Easy: 26, Medium: 50, Hard: 7)
 | 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-05 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-11-05 |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/) | Easy | 2026-11-05 |
+| 64 | [Minimum Path Sum](64-minimum-path-sum/) | Medium | 2026-11-05 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-11-05 |
 | 51 | [N-Queens](51-n-queens/) | Hard | 2026-11-05 |
 | 743 | [Network Delay Time](743-network-delay-time/) | Medium | 2026-11-05 |
@@ -87,5 +88,5 @@ Solved: 83 (Easy: 26, Medium: 50, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-05 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-05 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-05 |
-| 64 | [Minimum Path Sum](64-minimum-path-sum/) | Medium | 2026-11-05 |
+| 120 | [Triangle](120-triangle/) | Medium | 2026-11-05 |
 <!-- LEETHUB:TABLE:END -->
