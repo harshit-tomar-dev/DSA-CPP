@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 85 (Easy: 26, Medium: 52, Hard: 7)
+Solved: 86 (Easy: 26, Medium: 53, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -56,6 +56,7 @@ Solved: 85 (Easy: 26, Medium: 52, Hard: 7)
 | 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | 2026-11-06 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-11-06 |
 | 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard | 2026-11-06 |
+| 931 | [Minimum Falling Path Sum](931-minimum-falling-path-sum/) | Medium | 2026-11-06 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-11-06 |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/) | Easy | 2026-11-06 |
 | 64 | [Minimum Path Sum](64-minimum-path-sum/) | Medium | 2026-11-06 |
@@ -89,5 +90,5 @@ Solved: 85 (Easy: 26, Medium: 52, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-06 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-06 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-06 |
-| 931 | [Minimum Falling Path Sum](931-minimum-falling-path-sum/) | Medium | 2026-11-06 |
+| 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-11-06 |
 <!-- LEETHUB:TABLE:END -->
