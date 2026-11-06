@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 86 (Easy: 26, Medium: 53, Hard: 7)
+Solved: 87 (Easy: 26, Medium: 54, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Solved: 86 (Easy: 26, Medium: 53, Hard: 7)
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-11-06 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-11-06 |
 | 695 | [Max Area of Island](695-max-area-of-island/) | Medium | 2026-11-06 |
+| 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-11-06 |
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-11-06 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-11-06 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-11-06 |
@@ -90,5 +91,5 @@ Solved: 86 (Easy: 26, Medium: 53, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-06 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-06 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-06 |
-| 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-11-06 |
+| 322 | [Coin Change](322-coin-change/) | Medium | 2026-11-06 |
 <!-- LEETHUB:TABLE:END -->
