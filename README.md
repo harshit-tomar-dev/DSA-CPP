@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 88 (Easy: 26, Medium: 55, Hard: 7)
+Solved: 89 (Easy: 26, Medium: 56, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -74,6 +74,7 @@ Solved: 88 (Easy: 26, Medium: 55, Hard: 7)
 | 46 | [Permutations](46-permutations/) | Medium | 2026-11-07 |
 | 231 | [Power of Two](231-power-of-two/) | Easy | 2026-11-07 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-11-07 |
+| 1882 | [Process Tasks Using Servers](1882-process-tasks-using-servers/) | Medium | 2026-11-07 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-11-07 |
 | 684 | [Redundant Connection](684-redundant-connection/) | Medium | 2026-11-07 |
 | 143 | [Reorder List](143-reorder-list/) | Medium | 2026-11-07 |
@@ -92,5 +93,5 @@ Solved: 88 (Easy: 26, Medium: 55, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-07 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-07 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-07 |
-| 1882 | [Process Tasks Using Servers](1882-process-tasks-using-servers/) | Medium | 2026-11-07 |
+| 518 | [Coin Change II](518-coin-change-ii/) | Medium | 2026-11-07 |
 <!-- LEETHUB:TABLE:END -->
