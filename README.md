@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 89 (Easy: 26, Medium: 56, Hard: 7)
+Solved: 90 (Easy: 26, Medium: 57, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Solved: 89 (Easy: 26, Medium: 56, Hard: 7)
 | 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2026-11-07 |
 | 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-11-07 |
 | 322 | [Coin Change](322-coin-change/) | Medium | 2026-11-07 |
+| 518 | [Coin Change II](518-coin-change-ii/) | Medium | 2026-11-07 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-11-07 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-11-07 |
 | 207 | [Course Schedule](207-course-schedule/) | Medium | 2026-11-07 |
@@ -93,5 +94,5 @@ Solved: 89 (Easy: 26, Medium: 56, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-07 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-07 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-07 |
-| 518 | [Coin Change II](518-coin-change-ii/) | Medium | 2026-11-07 |
+| 279 | [Perfect Squares](279-perfect-squares/) | Medium | 2026-11-07 |
 <!-- LEETHUB:TABLE:END -->
