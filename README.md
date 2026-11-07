@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 90 (Easy: 26, Medium: 57, Hard: 7)
+Solved: 91 (Easy: 26, Medium: 58, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -72,6 +72,7 @@ Solved: 90 (Easy: 26, Medium: 57, Hard: 7)
 | 234 | [Palindrome Linked List](234-palindrome-linked-list/) | Easy | 2026-11-07 |
 | 437 | [Path Sum III](437-path-sum-iii/) | Medium | 2026-11-07 |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | 2026-11-07 |
+| 279 | [Perfect Squares](279-perfect-squares/) | Medium | 2026-11-07 |
 | 46 | [Permutations](46-permutations/) | Medium | 2026-11-07 |
 | 231 | [Power of Two](231-power-of-two/) | Easy | 2026-11-07 |
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-11-07 |
@@ -94,5 +95,5 @@ Solved: 90 (Easy: 26, Medium: 57, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-07 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-07 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-07 |
-| 279 | [Perfect Squares](279-perfect-squares/) | Medium | 2026-11-07 |
+| 343 | [Integer Break](343-integer-break/) | Medium | 2026-11-07 |
 <!-- LEETHUB:TABLE:END -->
