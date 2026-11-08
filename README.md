@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 92 (Easy: 26, Medium: 59, Hard: 7)
+Solved: 93 (Easy: 26, Medium: 60, Hard: 7)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -47,6 +47,7 @@ Solved: 92 (Easy: 26, Medium: 59, Hard: 7)
 | 84 | [Largest Rectangle in Histogram](84-largest-rectangle-in-histogram/) | Hard | 2026-11-08 |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/) | Easy | 2026-11-08 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-11-08 |
+| 300 | [Longest Increasing Subsequence](300-longest-increasing-subsequence/) | Medium | 2026-11-08 |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | 2026-11-08 |
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-11-08 |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 2026-11-08 |
@@ -96,5 +97,5 @@ Solved: 92 (Easy: 26, Medium: 59, Hard: 7)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-08 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-11-08 |
 | 127 | [Word Ladder](127-word-ladder/) | Hard | 2026-11-08 |
-| 300 | [Longest Increasing Subsequence](300-longest-increasing-subsequence/) | Medium | 2026-11-08 |
+| 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/) | Medium | 2026-11-08 |
 <!-- LEETHUB:TABLE:END -->
